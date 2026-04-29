@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rejected Appeals | Admin Panel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #0b3c5d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .dashboard {
+            display: flex;
+            min-height: calc(100vh - 70px);
+        }
+
+        .sidebar {
+            width: 240px;
+            background-color: #072f49;
+            color: white;
+            padding: 20px;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background-color: #0b3c5d;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #0b3c5d;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #0b3c5d;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .status {
+            font-weight: bold;
+            color: green;
+        }
+
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Admin Panel</h1>
+    <p>Rejected Appeals</p>
+</header>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h3>Admin Panel</h3>
+        <a href="Admin panel.html">Dashboard</a>
+        <a href="Approved appeals.html">Approved Appeals</a>
+        <a href="Rejected appeals.html" class="active">Rejected Appeals</a>
+        <a href="Admin login.html">Logout</a>
+    </div>
+
+    <div class="main-content">
+        <h2>Rejected Appeals List</h2>
+
+        <table>
+            <tr>
+                <th>Appeal ID</th>
+                <th>Student Name</th>
+                <th>Matric No</th>
+                <th>Appeal Type</th>
+                <th>Date Approved</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>AP002</td>
+                <td>John Smith</td>
+                <td>CSC/2021/0451</td>
+                <td>Course Registration</td>
+                <td>13-Feb-2026</td>
+                <td class="status rejected">Rejected</td>
+            </tr>
+
+            <tr>
+                <td>AP007</td>
+                <td>Samuel Adeyemi</td>
+                <td>CSC/2020/0882</td>
+                <td>Result Review</td>
+                <td>19-Feb-2026</td>
+                <td class="status rejected">Rejected</td>
+            </tr>
+
+        </table>
+
+        <footer>
+            <p>&copy; University of Ilesa Academic Appeals Review and Resolution System</p>
+        </footer>
+    </div>
+</div>
+
+</body>
+</html>

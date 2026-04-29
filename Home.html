@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Academic Appeals System | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f2f5f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #0b3c5d;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #072f49;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(11,60,93,0.8), rgba(11,60,93,0.8)),
+                        url('https://via.placeholder.com/1200x400') center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #f4b41a;
+            color: #072f49;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .hero a:hover {
+            background-color: #e0a50f;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #0b3c5d;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b3c5d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Academic Appeals Review and Resolution System</h1>
+    <p>Fairness • Transparency • Accountability</p>
+</header>
+
+<nav>
+    <a href="Submit an appeal.html">Submit Appeal</a>
+    <a href="Check Status.html">Check Status</a>
+    <a href="Admin login.html">Admin Login</a>
+    <a href="Contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to the Academic Appeals System</h2>
+    <p>
+        This platform provides students with a secure and transparent way to submit,
+        track, and resolve academic appeals within the institution.
+    </p>
+    <a href="Submit an appeal.html">Get Started</a>
+</section>
+
+<div class="container">
+    <div class="cards">
+
+        <div class="card">
+            <h3>Submit an Appeal</h3>
+            <p>
+                Lodge academic complaints such as grading issues,
+                examination irregularities, or registration problems.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Track Appeal Status</h3>
+            <p>
+                Monitor the progress of your appeal in real time
+                from submission to final resolution.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Secure Review Process</h3>
+            <p>
+                Appeals are reviewed by authorized academic panels
+                in line with institutional policies.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Timely Resolution</h3>
+            <p>
+                Ensures faster decision-making and proper communication
+                between students and administrators.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; University Of Ilesa Academic Appeals Review and Resolution System</p>
+</footer>
+
+</body>
+</html>
